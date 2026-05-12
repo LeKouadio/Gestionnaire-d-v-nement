@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire d'événements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- EN-TÊTE DE L'APPLICATION -->
+    <header class="app-header">
+        <h1>📅 Mes Événements</h1>
+        <p class="subtitle">Organise ta vie, un événement à la fois</p>
+    </header>
+    <!-- FORMULAIRE DE CRÉATION -->
+     <main class="container">
+        <section class="form-section">
+            <h2>Créer un événement</h2>
+
+            <div class="form-group">
+                <label for="event-title">Titre *</label>
+                <input type="text" id="event-title" placeholder="Ex : Réunion d'équipe">
+            </div>
+
+            <div class="form-group">
+                <label for="event-date"> Date *</label>
+                <input type="date" id="event-date">
+            </div>
+
+            <div class="form-group">
+                <label for="event-location">Lieu</label>
+                <input type="text" id="event-location" placeholder="Ex : Abidjan, salle A">
+            </div>
+
+            <div class="form-group">
+                <label for="event-description">Description</label>
+                <textarea id="event-description" rows="3" placeholder="Détails de l'événement..."></textarea>
+            </div>
+
+            <button id="add-event-btn" class="btn-primary">+ Ajouter l'événement</button>
+        </section>
+
+        <!-- LISTE DES ÉVÉNEMENTS -->
+         <section class="events-section">
+            <h2>Mes événements <span id="event-count">(0)</span></h2>
+             <div id="events-list">
+                <!-- Les événements seront injectés ici par JavaScript -->
+             </div>
+         </section>
+     </main>
+     
+        <script src="app.js"></script>
+</body>
+</html>
